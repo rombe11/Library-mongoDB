@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Demo</title>
+</head>
+<body>
+
+  <!-- Buttons for each function -->
+  <div>
+    <button onclick="executeFunction('addAuthor')">Add Author</button>
+    <button onclick="executeFunction('updateAuthor')">Update Author</button>
+    <button onclick="executeFunction('getAuthorBooks')">Get Author's Books</button>
+    <!-- Add buttons for other functions -->
+  </div>
+
+  <!-- Section to display current response -->
+  <div>
+    <h2>Current Response</h2>
+    <pre id="response"></pre>
+  </div>
+
+  <script>
+    // Function to execute API functions
+    function executeFunction(apiFunction) {
+      // You need to implement the logic to call the corresponding API function
+      // and update the response section with the result.
+      // For demonstration purposes, I'm just displaying a placeholder message.
+
+      // Replace the following line with your actual API call logic
+      const fakeApiResponse = `Executing ${apiFunction}... Placeholder response.`;
+
+      // Update the response section
+      document.getElementById('response').textContent = JSON.stringify(fakeApiResponse, null, 2);
+    }
+  </script>
+
+</body>
+</html>
